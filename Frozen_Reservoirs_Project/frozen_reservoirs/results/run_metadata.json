@@ -1,0 +1,52 @@
+{
+  "n": 74853,
+  "base_features": [
+    "q",
+    "q_lag1",
+    "q_lag7",
+    "q_mean7",
+    "q_mean30",
+    "prcp",
+    "prcp_mean7",
+    "prcp_mean30",
+    "temp",
+    "temp_mean7",
+    "temp_mean30",
+    "tmin",
+    "tmax",
+    "srad",
+    "vp",
+    "dayl",
+    "sin_doy",
+    "cos_doy",
+    "basin_06043500",
+    "basin_06191500",
+    "basin_06224000",
+    "basin_06278300",
+    "basin_06280300",
+    "basin_06289000"
+  ],
+  "snow_features": [
+    "snow_storage",
+    "snow_change7"
+  ],
+  "real_swe": true,
+  "counts": {
+    "train": 42422,
+    "test": 21445,
+    "validation": 10908,
+    "purged": 78
+  },
+  "winner": {
+    "split": "validation",
+    "ablation": "without_snow",
+    "model": "hist_gradient_boosting",
+    "RMSE": 0.5020077363070499,
+    "MAE": 0.16236119620797454,
+    "NSE": 0.8607839263805693,
+    "bias": 0.042453349796974384
+  },
+  "python": "3.12.16",
+  "target": "mean Q(t+1),...,Q(t+7); issue after end of day t",
+  "seed": 42
+}

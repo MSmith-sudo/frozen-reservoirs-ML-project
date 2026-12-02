@@ -1,0 +1,108 @@
+[
+  {
+    "ablation": "without_snow",
+    "model": "linear",
+    "parameters": {},
+    "RMSE": 0.6659797805266903,
+    "MAE": 0.2651988652044076,
+    "NSE": 0.7549861419115106,
+    "bias": 0.019304062338141453
+  },
+  {
+    "ablation": "without_snow",
+    "model": "random_forest",
+    "parameters": {
+      "min_samples_leaf": 5
+    },
+    "RMSE": 0.5461888161103495,
+    "MAE": 0.16443321676277772,
+    "NSE": 0.8352011535781677,
+    "bias": 0.03356735979620858
+  },
+  {
+    "ablation": "without_snow",
+    "model": "random_forest",
+    "parameters": {
+      "min_samples_leaf": 20
+    },
+    "RMSE": 0.5433485556669717,
+    "MAE": 0.16823704787693655,
+    "NSE": 0.8369106526044416,
+    "bias": 0.03316521402979376
+  },
+  {
+    "ablation": "without_snow",
+    "model": "hist_gradient_boosting",
+    "parameters": {
+      "max_leaf_nodes": 15
+    },
+    "RMSE": 0.520284880203048,
+    "MAE": 0.1680724103224972,
+    "NSE": 0.8504622053707778,
+    "bias": 0.04005450615386906
+  },
+  {
+    "ablation": "without_snow",
+    "model": "hist_gradient_boosting",
+    "parameters": {
+      "max_leaf_nodes": 31
+    },
+    "RMSE": 0.5020077363070499,
+    "MAE": 0.16236119620797454,
+    "NSE": 0.8607839263805693,
+    "bias": 0.042453349796974384
+  },
+  {
+    "ablation": "with_snow",
+    "model": "linear",
+    "parameters": {},
+    "RMSE": 0.6622744503236766,
+    "MAE": 0.2605489028388367,
+    "NSE": 0.7577049383065637,
+    "bias": 0.01127153537504676
+  },
+  {
+    "ablation": "with_snow",
+    "model": "random_forest",
+    "parameters": {
+      "min_samples_leaf": 5
+    },
+    "RMSE": 0.5377396822274685,
+    "MAE": 0.15965726296921517,
+    "NSE": 0.840260348212626,
+    "bias": 0.019823125654741845
+  },
+  {
+    "ablation": "with_snow",
+    "model": "random_forest",
+    "parameters": {
+      "min_samples_leaf": 20
+    },
+    "RMSE": 0.5359906101371024,
+    "MAE": 0.1628476517886956,
+    "NSE": 0.8412978084883083,
+    "bias": 0.019185770689775252
+  },
+  {
+    "ablation": "with_snow",
+    "model": "hist_gradient_boosting",
+    "parameters": {
+      "max_leaf_nodes": 15
+    },
+    "RMSE": 0.5054698455345967,
+    "MAE": 0.16036766777752762,
+    "NSE": 0.858857090532601,
+    "bias": 0.02020136593366978
+  },
+  {
+    "ablation": "with_snow",
+    "model": "hist_gradient_boosting",
+    "parameters": {
+      "max_leaf_nodes": 31
+    },
+    "RMSE": 0.5027154601182122,
+    "MAE": 0.15664104177826216,
+    "NSE": 0.8603911197612276,
+    "bias": 0.021314378557210224
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "all_checks_passed": true,
+  "verified_source_files": 27,
+  "sampled_calendar_labels_and_lags": 300,
+  "modeling_rows": 74775,
+  "test_rows": 21445,
+  "matched_feature_columns": 26
+}

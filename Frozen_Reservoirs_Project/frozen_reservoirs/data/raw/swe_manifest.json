@@ -1,0 +1,50 @@
+[
+  {
+    "basin": "06043500",
+    "url": "https://daymet.ornl.gov/single-pixel/api/data?lat=45.49743&lon=-111.27051&vars=swe&start=1980-01-01&end=2014-12-31",
+    "latitude": "45.49743",
+    "longitude": "-111.27051",
+    "representation": "nearest Daymet 1-km grid cell to gauge; not basin mean",
+    "sha256": "ec0b3e3ca5d1ac8681f5656ba2bc8c38aac9324c3afdae0b41fc4eff5e51ead9"
+  },
+  {
+    "basin": "06191500",
+    "url": "https://daymet.ornl.gov/single-pixel/api/data?lat=45.11188&lon=-110.79438&vars=swe&start=1980-01-01&end=2014-12-31",
+    "latitude": "45.11188",
+    "longitude": "-110.79438",
+    "representation": "nearest Daymet 1-km grid cell to gauge; not basin mean",
+    "sha256": "43f58be577bb6aa7e9c3809ae0281437fe2c01ca1d3e84e892f3e1624c369b81"
+  },
+  {
+    "basin": "06224000",
+    "url": "https://daymet.ornl.gov/single-pixel/api/data?lat=43.1769&lon=-109.20291&vars=swe&start=1980-01-01&end=2014-12-31",
+    "latitude": "43.1769",
+    "longitude": "-109.20291",
+    "representation": "nearest Daymet 1-km grid cell to gauge; not basin mean",
+    "sha256": "f20586ff9e6353cd7523bd86c9ff5fceb2392b6d3d285cc68bd058e31c8446e7"
+  },
+  {
+    "basin": "06278300",
+    "url": "https://daymet.ornl.gov/single-pixel/api/data?lat=44.50802&lon=-107.40369&vars=swe&start=1980-01-01&end=2014-12-31",
+    "latitude": "44.50802",
+    "longitude": "-107.40369",
+    "representation": "nearest Daymet 1-km grid cell to gauge; not basin mean",
+    "sha256": "0f707fdbeea0743e926640f886375d48b0894da5e6d6827eaf7b07e38b5055ed"
+  },
+  {
+    "basin": "06280300",
+    "url": "https://daymet.ornl.gov/single-pixel/api/data?lat=44.20828&lon=-109.55489&vars=swe&start=1980-01-01&end=2014-12-31",
+    "latitude": "44.20828",
+    "longitude": "-109.55489",
+    "representation": "nearest Daymet 1-km grid cell to gauge; not basin mean",
+    "sha256": "f41d472b4c499bd2e9fe705e2d378113306584d683d7ea0102b53849729a249e"
+  },
+  {
+    "basin": "06289000",
+    "url": "https://daymet.ornl.gov/single-pixel/api/data?lat=45.00691&lon=-107.61509&vars=swe&start=1980-01-01&end=2014-12-31",
+    "latitude": "45.00691",
+    "longitude": "-107.61509",
+    "representation": "nearest Daymet 1-km grid cell to gauge; not basin mean",
+    "sha256": "7457290636883abc74a42b7d2ce16045bfadf031cc37d236f0cfdb1688a3fbac"
+  }
+]

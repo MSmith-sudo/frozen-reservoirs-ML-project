@@ -1,0 +1,128 @@
+[
+  {
+    "basin": "06043500",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/10/06043500_lump_cida_forcing_leap.txt",
+    "sha256": "2cba88bb2883ce62c5d95246a98e311e118578044ab51e7cae8498d77f58dc7c",
+    "bytes": 750600
+  },
+  {
+    "basin": "06043500",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/usgs_streamflow/10/06043500_streamflow_qc.txt",
+    "sha256": "358cf4fd065724c545d0b804a0a20c2cdd8a1f9865d18e916307051a55f61624",
+    "bytes": 397052
+  },
+  {
+    "basin": "06191500",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/10/06191500_lump_cida_forcing_leap.txt",
+    "sha256": "622a8c7827a9e63ff2db68906215ebdbc2d916f4ae2d2a5dc7c7b4b33c2f6bab",
+    "bytes": 750880
+  },
+  {
+    "basin": "06191500",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/usgs_streamflow/10/06191500_streamflow_qc.txt",
+    "sha256": "69f9cef5af9e5884cd26ae12c9322346b95310aaa2cf7bd0e588cef94d1c995a",
+    "bytes": 397402
+  },
+  {
+    "basin": "06224000",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/10/06224000_lump_cida_forcing_leap.txt",
+    "sha256": "7266ff76ef1324aee3ca4269e33fe6bc0bce6ca782956c97dfcec615f90c2237",
+    "bytes": 751185
+  },
+  {
+    "basin": "06224000",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/usgs_streamflow/10/06224000_streamflow_qc.txt",
+    "sha256": "c656071b42b18d41374eb3a9c871f76e7f7290a3f31c6eac79bac39870373d6f",
+    "bytes": 396888
+  },
+  {
+    "basin": "06278300",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/10/06278300_lump_cida_forcing_leap.txt",
+    "sha256": "dbcf04d45db2abcdd22388085b1781681e0e6a96d0417919498134acbc5dca92",
+    "bytes": 751315
+  },
+  {
+    "basin": "06278300",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/usgs_streamflow/10/06278300_streamflow_qc.txt",
+    "sha256": "4aa6ab97df7c40874677a48d903a8bd86eb88b4bf3836868035c8bc3d7dce719",
+    "bytes": 398494
+  },
+  {
+    "basin": "06280300",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/10/06280300_lump_cida_forcing_leap.txt",
+    "sha256": "388f1cd5ab78b8d173fdbf9e003b5ba12099fff1cd8246b0b5f38f87b0c90570",
+    "bytes": 751549
+  },
+  {
+    "basin": "06280300",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/usgs_streamflow/10/06280300_streamflow_qc.txt",
+    "sha256": "80fb76c076717a82d8886a5a1a145b53ef215cd2641b785f1ec4f7f9e91479ab",
+    "bytes": 396856
+  },
+  {
+    "basin": "06289000",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/10/06289000_lump_cida_forcing_leap.txt",
+    "sha256": "3a208fda07713806be49c25d18ba72e20bdda93aaaec4c88cafd66d017a081fb",
+    "bytes": 750630
+  },
+  {
+    "basin": "06289000",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/usgs_streamflow/10/06289000_streamflow_qc.txt",
+    "sha256": "6c7e4e00272f8b5fcfd00f28f77022dde6661c14af3ddb698e400ee32d1407d8",
+    "bytes": 396856
+  },
+  {
+    "basin": "06043500",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/basin_mean_forcing/maurer/10/06043500_lump_maurer_forcing_leap.txt",
+    "sha256": "5ac732fddeac6b76a4664831dbae8acce096cd29e229cc94789f5f3af0f318cc",
+    "bytes": 621377
+  },
+  {
+    "basin": "06191500",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/basin_mean_forcing/maurer/10/06191500_lump_maurer_forcing_leap.txt",
+    "sha256": "cae7b1cc41bef6843b86ce9cefeaab741446cc1e115c8f75c6bae5356c1dd5c7",
+    "bytes": 621834
+  },
+  {
+    "basin": "06224000",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/basin_mean_forcing/maurer/10/06224000_lump_maurer_forcing_leap.txt",
+    "sha256": "a7b5bf98350fb5da8406a2ec1b270edace5d62573c67d710280ec68bd7bb3c1d",
+    "bytes": 622209
+  },
+  {
+    "basin": "06278300",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/basin_mean_forcing/maurer/10/06278300_lump_maurer_forcing_leap.txt",
+    "sha256": "1accd77eabf5f2f18460d3e26c94aa6e312c38c5727003419d10aa5267c0609d",
+    "bytes": 623322
+  },
+  {
+    "basin": "06280300",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/basin_mean_forcing/maurer/10/06280300_lump_maurer_forcing_leap.txt",
+    "sha256": "7e9deda859df92317e448e03b79afa2632573b35956b4523c1b8a8e27cb46351",
+    "bytes": 621134
+  },
+  {
+    "basin": "06289000",
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "member": "basin_dataset_public_v1p2/basin_mean_forcing/maurer/10/06289000_lump_maurer_forcing_leap.txt",
+    "sha256": "aaf2b90a12733d516b270e02a2a72c3f32a75db62d7cf2da89b89d24ee8d4d32",
+    "bytes": 621326
+  }
+]

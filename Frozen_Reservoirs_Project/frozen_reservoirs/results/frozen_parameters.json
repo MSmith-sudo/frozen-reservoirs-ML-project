@@ -1,0 +1,9 @@
+{
+  "linear": {},
+  "random_forest": {
+    "min_samples_leaf": 20
+  },
+  "hist_gradient_boosting": {
+    "max_leaf_nodes": 31
+  }
+}
